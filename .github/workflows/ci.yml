@@ -1,4 +1,5 @@
 name: CI
+# Builds and publishes a downloadable debug APK for device testing.
 
 on:
   push:
