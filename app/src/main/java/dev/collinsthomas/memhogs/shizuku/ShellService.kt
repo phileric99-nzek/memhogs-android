@@ -17,7 +17,7 @@ class ShellService : IShellService.Stub() {
         destroy()
     }
 
-    override fun meminfo(): String = execute("dumpsys", "meminfo")
+    override fun meminfo(): String = execute("dumpsys", "-t", "60", "meminfo")
 
     override fun activityProcesses(): String = execute("dumpsys", "activity", "lru")
 
